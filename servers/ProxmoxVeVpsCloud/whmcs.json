@@ -1,0 +1,29 @@
+{
+    "schema": "1.0",
+    "type": "whmcs-provisioning",
+    "name": "ProxmoxVeVpsCloud",
+    "license": "proprietary",
+    "category": "provisioning",
+    "description": {
+        "name": "Proxmox VE VPS & Cloud",
+        "tagline": "Offer virtual machines as single VPS instances or cloud environments with a unified product configurable in two modes.",
+        "short": "Offer virtual machines as single VPS instances or cloud environments with a unified product configurable in two modes.",
+        "long": "Proxmox VE VPS & Cloud For WHMCS is an all-in-one module that unifies traditional VPS provisioning with advanced cloud server management, giving you unmatched flexibility directly within WHMCS. Whether you offer clients a single virtual machine or let them deploy multiple VMs within their resource pool, this dual-mode solution adapts to any hosting business model.\nWith just one product, you can define whether it behaves like a classic VPS or a dynamic cloud environment. From there, clients gain access to a wide range of tools: backups, snapshots, power tasks, private networks, firewalls, console access (noVNC, SPICE, Xterm.js), and more.  All delivered through a modern, unified client area interface. The module also includes an enhanced Proxmox VE VPS & Cloud addon, giving you full control over servers, IP addresses, and clusters. It ensures stable backend management and secure proxy-ready console integration. A standout feature is the built-in App Templates system, letting you create customized KVM or LXC templates, ISO boot options, and archived images, all fully integrated with the Media Library. This allows you to offer preconfigured systems and tailored deployments that match your clients\u2019 needs from the first boot.\nWhether you are delivering straightforward VPS hosting or flexible cloud infrastructure, Proxmox VE VPS & Cloud For WHMCS provides the power, control, and adaptability you need - all backed by an official partnership with Proxmox Server Solutions GmbH."
+    },
+    "logo": {
+        "filename": "logo.png"
+    },
+    "support": {
+        "homepage": "https:\/\/www.modulesgarden.com\/products\/whmcs\/proxmox-ve-vps-and-cloud",
+        "learn_more": "https:\/\/www.modulesgarden.com\/products\/whmcs\/proxmox-ve-vps-and-cloud#features",
+        "support_url": "https:\/\/www.modulesgarden.com\/support",
+        "docs_url": "https:\/\/www.docs.modulesgarden.com\/Proxmox_VE_VPS_And_Cloud_For_WHMCS"
+    },
+    "authors": [
+        {
+            "name": "ModulesGarden",
+            "homepage": "https:\/\/www.modulesgarden.com\/"
+        }
+    ],
+    "hash": "0b5556ad94e95cdb18f010f1d46880e73baddc1b"
+}

@@ -1,0 +1,45 @@
+home:
+  icon: 'home'
+servers:
+  icon: 'server'
+  submenu:
+    list: {}
+    vms: {}
+    recoveryVms: {}
+    taskHistory: {}
+ipManagement:
+  icon: 'swap-vertical'
+  submenu:
+    management: {}
+    log: {}
+appCenter:
+  icon: 'widgets'
+settings:
+  icon: 'cog'
+  submenu:
+    index: {}
+    backupScheduleTemplates: {}
+    firewallTemplates: {}
+tools:
+  icon: 'wrench'
+  submenu:
+    logs: {}
+    queue: {}
+    proxy: {}
+    schedule: {}
+    translations: {}
+    mediaLibrary: {}
+documentation:
+  icon: 'file-document'
+  externalUrl: "https://www.docs.modulesgarden.com/Proxmox_VE_VPS_And_Cloud_For_WHMCS"
+  target: '_blank'
+queue:
+  hide: true
+easyTranslator:
+  hide: true
+mediaLibrary:
+  hide: true
+logs:
+  hide: true
+schedule:
+  hide: true

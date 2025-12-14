@@ -1,0 +1,17 @@
+AppCenter: true
+AccessControl: true
+Cache: true
+CommandLine: true
+Samples: true
+Logs: true
+ModuleSettings: true
+RequirementsChecker: true
+Queue: true
+DevTools: true
+Product: true
+Notifier: false
+MediaLibrary: true
+EasyTranslator: true
+Scheduler: true
+VncConsole: true
+Xtermjs: true

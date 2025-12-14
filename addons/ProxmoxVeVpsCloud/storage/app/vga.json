@@ -1,0 +1,18 @@
+{
+  "0": "Use Template Settings",
+  "default": "Default",
+  "std": "Standard VGA",
+  "cirrus"  : "Cirrus Logic",
+  "vmware": "VMWare",
+  "qxl": "SPICE",
+  "qxl2": "SPICE dual monitor",
+  "qxl3": "SPICE three monitor",
+  "qxl4": "SPICE four monitor",
+  "serial0": "Serial terminal 0",
+  "serial1": "Serial terminal 1",
+  "serial2": "Serial terminal 2",
+  "serial3": "Serial terminal 3",
+  "virtio": "VirtIO-GPU",
+  "virtio-gl": "VirGL-GPU",
+  "none": "None"
+}

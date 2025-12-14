@@ -1,0 +1,1 @@
+ALTER TABLE `ProxmoxAddon_Backups` CHANGE `create_date` `create_date` TIMESTAMP DEFAULT '2000-01-01 01:00:00';

@@ -1,0 +1,48 @@
+{
+    "repositories":[
+        {
+            "type":"vcs",
+            "url":"git@git.mglocal:whmcs-products/module-framework.git"
+        }
+    ],
+    "require":{
+        "modulesgarden/whmcs-framework":"dev-staging",
+        "phpseclib/phpseclib": "~3.0"
+    },
+    "scripts": {
+        "fw-install": [
+            "\\ModulesGarden\\ModuleFramework\\Install\\Installer::run"
+        ]
+    },
+    "autoload": {
+        "psr-4": {
+            "ModulesGarden\\ProxmoxVeVpsCloud\\Core\\": "./core",
+            "ModulesGarden\\ProxmoxVeVpsCloud\\App\\": "./app",
+            "ModulesGarden\\ProxmoxVeVpsCloud\\Packages\\": "./packages",
+            "ModulesGarden\\ProxmoxVeVpsCloud\\Components\\": "./components",
+            "ModulesGarden\\ProxmoxVeVpsCloud\\Fragments\\": "./fragments",
+            "ModulesGarden\\ProxmoxVeVpsCloud\\Install\\": "./install"
+        },
+        "files": [
+            "core/Helper/Functions.php",
+            "app/Libs/IPv6.php"
+        ]
+    },
+    "extra": {
+        "packages": [
+            "AppCenter",
+            "Cache",
+            "CommandLine",
+            "EasyTranslator",
+            "Logs",
+            "MediaLibrary",
+            "ModuleSettings",
+            "Product",
+            "Queue",
+            "RequirementsChecker",
+            "Scheduler",
+            "VncConsole",
+            "Xtermjs"
+        ]
+    }
+}

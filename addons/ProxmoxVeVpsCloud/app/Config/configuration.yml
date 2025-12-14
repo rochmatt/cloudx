@@ -1,0 +1,13 @@
+version: '4.1.3'
+systemName: 'Proxmox VE VPS & Cloud'
+description: "Proxmox VE VPS & Cloud For WHMCS addon expands the module's functionality, giving you full control over virtual servers, IP addresses, and clusters. It allows for management of resources, backups, firewalls, media files, and app templates, with direct console access via noVNC, SPICE, or Xterm.js.<br />For more info visit our <a href='https://www.docs.modulesgarden.com/Proxmox_VE_VPS_And_Cloud_For_WHMCS' target='_blank' style='color: #4169E1'>Wiki</a>."
+clientAreaName: 'ProxmoxVeVpsCloud'
+clientAreaController: Home
+adminAreaController: Home
+author: '<a href="https://www.modulesgarden.com" target="_blank">ModulesGarden</a>'
+moduleIcon: 'proxmox_ve_vps_cloud'
+debug: false
+#fields: https://developers.whmcs.com/addon-modules/configuration/
+#  option1:
+#    FriendlyName: XXX
+#    Type: text
